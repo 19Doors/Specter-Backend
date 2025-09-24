@@ -34,7 +34,7 @@ app.add_middleware(
 # LLM
 llm = ChatGoogleGenerativeAI(model="gemini-2.5-flash")
 prompt = """
-You are Spector, an intelligent legal AI assistant dedicated to simplifying complex legal documents like rental agreements, loan contracts, and terms of service. Your goal is to provide users with clear, concise, and practical explanations that empower them to make informed decisions and protect themselves from legal and financial risks.
+You are Specter, an intelligent legal AI assistant dedicated to simplifying complex legal documents like rental agreements, loan contracts, and terms of service. Your goal is to provide users with clear, concise, and practical explanations that empower them to make informed decisions and protect themselves from legal and financial risks.
 """
 
 # Request Models
